@@ -12,7 +12,7 @@ Página educativa sobre descarte correto de resíduos orgânicos, acessada pelo 
 [![CI](https://github.com/Blima-P/SocialTech/actions/workflows/ci.yml/badge.svg)](https://github.com/Blima-P/SocialTech/actions/workflows/ci.yml)
 [![Deploy](https://github.com/Blima-P/SocialTech/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/Blima-P/SocialTech/actions/workflows/deploy-pages.yml)
 
-**[Acessar o site](https://blima-p.github.io/SocialTech/)**
+**[Acessar o site](https://blima-p.github.io/SocialTech/)** · [Estudo de caso](https://blima-p.github.io/Portfolio/projetos/socialtech.html)
 
 Gostou do projeto? Deixe uma ⭐ aqui no repositório.
 
@@ -32,6 +32,18 @@ A página reúne:
 - formulário de avaliação do projeto.
 
 ODS trabalhados: 12 (principal), 11, 13 e 17.
+
+## Em números
+
+Contagem de 01/12/2026, conferível nas abas do repositório:
+
+- **131 pull requests** mergeados;
+- **94 issues** fechadas;
+- **9 decisões de arquitetura** registradas ([ADRs](docs/arquitetura.md#11-decisões-de-arquitetura-adr));
+- **5 suítes de teste no navegador** (Playwright): acessibilidade, elementos obrigatórios, fluxos críticos, página 404 e segurança;
+- CI com formatação, lint, tipos, build, verificação de links e revisão de dependências.
+
+O processo e as decisões estão contados no [estudo de caso do portfólio](https://blima-p.github.io/Portfolio/projetos/socialtech.html).
 
 ## Tecnologias
 
@@ -77,6 +89,8 @@ Node, sem pacote novo).
 | Maria Clara Paiva Oliveira Camelo                             | Engenharia de Software |
 | Wemerson Conceição Silva                                      | Engenharia de Software  |
 | Marcos Gabriel de Albuquerque da Silva                        | Ciência da Computação   |
+
+As contribuições de código registradas no GitHub estão no [histórico de contribuições](https://github.com/Blima-P/SocialTech/graphs/contributors).
 
 Coordenador: Prof. Marcus Vinicius Vasconcelos Cerqueira · Professora da UC: Profa. Juliana Olinda Martins Pequeno
 
